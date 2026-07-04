@@ -6,7 +6,7 @@ the same story, told two ways — measured, not just noticed. echochamber compar
 
 ## try it
 
-🔗 [live demo](#) *(link added after deployment)*
+🔗 (https://echochamber-deets404.streamlit.app)
 
 ## what it does
 
