@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+streamlit
+pandas
+altair
+transformers
+torch
+sentence-transformers

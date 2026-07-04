@@ -1,0 +1,6 @@
+env311/
+venv/
+__pycache__/
+*.pyc
+source1.txt
+source2.txt
